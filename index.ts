@@ -1,0 +1,5 @@
+export { default as Sobre } from './Sobre'
+export { Processo } from './Sobre'
+export { Depoimentos } from './Sobre'
+export { CtaFinal } from './Sobre'
+export { Footer } from './Sobre'

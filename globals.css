@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap');
+
+:root {
+  --gold: #C8A96A;
+  --gold-hover: #b8985a;
+  --dark: #0D1018;
+  --card: #13161f;
+  --card2: #181c28;
+  --border: rgba(255,255,255,0.07);
+  --border-gold: rgba(200,169,106,0.25);
+  --text: #F0F2F5;
+  --muted: #7A8399;
+  --muted2: #a0a8bc;
+  --green: #4caf7d;
+  --red: #e05a5a;
+  --serif: 'Cormorant', Georgia, serif;
+  --sans: 'Jost', system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--dark);
+  color: var(--text);
+  font-family: var(--sans);
+  font-weight: 300;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; font-family: var(--sans); }
+input, select, textarea { font-family: var(--sans); }
+
+/* ── Utilitários tipográficos ── */
+.serif { font-family: var(--serif); }
+.gold  { color: var(--gold); }
+.muted { color: var(--muted); }
+
+/* ── Botões globais ── */
+.btn-gold {
+  background: var(--gold);
+  color: var(--dark);
+  border: none;
+  padding: 14px 36px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+.btn-gold:hover { background: var(--gold-hover); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-gold);
+  padding: 14px 36px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 400;
+  transition: all 0.2s;
+}
+.btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+/* ── Eyebrow ── */
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.eyebrow-line {
+  flex: 0 0 32px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* ── Section title ── */
+.section-title {
+  font-family: var(--serif);
+  font-size: 42px;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--text);
+}
+.section-title em { font-style: italic; color: var(--gold); }
